@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dream Garage 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <button id="bCars" class="mob">Cars</button>
+  <h1>DREAM GARAGE 3D</h1>
+  <nav><button id="bSave">Save build</button><button id="bColl">Collection</button><button id="bPhoto">Photo</button><button id="bReset">Reset view</button><button id="bSpin">Spin: on</button></nav>
+  <button id="bTune" class="mob">Tune</button>
+</header>
+<main>
+  <aside id="cars"></aside>
+  <section id="stage"><canvas id="gl"></canvas><div id="note" hidden></div><div id="info"></div></section>
+  <aside id="tune"></aside>
+</main>
+<div id="photo" hidden>
+  <select id="angle"><option value="0.7,1.3">Front quarter</option><option value="1.57,1.45">Front</option><option value="0,1.42">Side</option><option value="-2.3,1.25">Rear quarter</option><option value="0.7,0.55">High</option></select>
+  <select id="light"><option>Showroom</option><option>Red line</option><option>Ice</option><option>Sunset</option></select>
+  <button id="bShot">Download photo</button><button id="bExit">Exit photo</button>
+</div>
+<dialog id="coll"><h2>Your collection</h2><div id="list"></div><form method="dialog"><button>Close</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/DRACOLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/libs/meshopt_decoder.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
